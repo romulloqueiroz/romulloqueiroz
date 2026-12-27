@@ -10,7 +10,7 @@ I'm **Romullo Bernardo**, a Senior Full-Stack & Applied AI Engineer based in Tok
 
 I help SaaS teams turn AI prototypes into usable product features. My work combines product ownership and full-stack delivery with interfaces where users can review, edit and approve agent proposals.
 
-**Remote contracts from Japan · Available October 2026** — [Connect on LinkedIn](https://www.linkedin.com/in/romullo-bernardo/)
+**Open to full-time or contract roles · Remote in Japan or hybrid in Tokyo** — [Connect on LinkedIn](https://www.linkedin.com/in/romullo-bernardo/)
 
 ## Selected work
 
@@ -46,6 +46,10 @@ Separate companion packages in the Language-Lit organization:
 
 [**Merged PR #22913**](https://github.com/mastra-ai/mastra/pull/22913): fixed Pino error serialization so error messages and stack traces are preserved when logged under the `error` key. Included regression tests, documentation and a changeset.
 
+### sysmodel — systems design with human review
+
+[sysmodel](https://github.com/romulloqueiroz/sysmodel) is a Claude Code skill that turns a product idea into a traceable system design. It keeps requirements, interfaces, and tests in one YAML model, checks them for gaps, and asks a person to approve each design stage before generating build specs.
+
 ## Stack
 
 TypeScript · React · Next.js · React Native · Node.js · Go · Mastra · Firebase · Google Cloud · PostgreSQL
@@ -66,7 +70,7 @@ TypeScript · React · Next.js · React Native · Node.js · Go · Mastra · Fir
 
 ## Work with me
 
-My strongest fit is a product team that needs senior delivery across the interface, backend and AI workflow. I am seeking international remote contracts from October 2026, with Japanese opportunities also of interest.
+My strongest fit is a product team that needs senior delivery across the interface, backend and AI workflow. I’m open to full-time and contract roles, with fully remote work from Japan or a hybrid setup in Tokyo.
 
 [Let's discuss your product →](https://www.linkedin.com/in/romullo-bernardo/)
 
