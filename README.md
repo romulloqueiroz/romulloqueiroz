@@ -10,7 +10,7 @@ I'm **Romullo Bernardo**, a Senior Full-Stack & Applied AI Engineer based in Tok
 
 I help SaaS teams turn AI prototypes into usable product features. My work combines product ownership and full-stack delivery with interfaces where users can review, edit and approve agent proposals.
 
-**Open to full-time or contract roles · Remote in Japan or hybrid in Tokyo** — [Connect on LinkedIn](https://www.linkedin.com/in/romullo-bernardo/)
+**Available for contract work (業務委託) · Fully remote from Japan or hybrid in Tokyo** — [Connect on LinkedIn](https://www.linkedin.com/in/romullo-bernardo/)
 
 ## Selected work
 
@@ -70,7 +70,7 @@ TypeScript · React · Next.js · React Native · Node.js · Go · Mastra · Fir
 
 ## Work with me
 
-My strongest fit is a product team that needs senior delivery across the interface, backend and AI workflow. I’m open to full-time and contract roles, with fully remote work from Japan or a hybrid setup in Tokyo.
+My strongest fit is a product team that needs senior delivery across the interface, backend and AI workflow. I’m prioritizing contract engagements.
 
 [Let's discuss your product →](https://www.linkedin.com/in/romullo-bernardo/)
 
